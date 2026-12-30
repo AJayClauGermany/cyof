@@ -1,0 +1,2 @@
+# Small projects that exist to be analysed by the tests.
+exclude = ["tests/fixtures/"]
